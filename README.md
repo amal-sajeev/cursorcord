@@ -120,7 +120,6 @@ Free to use, modify, and build upon — attribution appreciated.
 
 **Amal Sajeev**  
 💡 Curious coder. Minimalist by design.  
-📬 [Connect on GitHub](https://github.com/yourusername)
 
 ---
 
